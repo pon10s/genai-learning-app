@@ -1,8 +1,9 @@
 {
   "articles": [
-    "articles/llm-november-2026-updates.json",
-    "articles/ai-driven-dev-devin-manmonth.json",
-    "articles/generative-ai-trends-2026h1.json",
-    "articles/ai-driven-dev-human-understanding.json"
+    "articles/q4-ai-intelligence-report-2026.json",
+    "articles/ai-dev-paradox-2026.json",
+    "articles/test-driven-development-2026.json",
+    "articles/ai-trends-nov-2026.json",
+    "articles/ai-driven-dev-devin-man-month.json"
   ]
 }
