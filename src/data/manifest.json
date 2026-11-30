@@ -1,9 +1,9 @@
 {
   "articles": [
-    "articles/q4-ai-intelligence-report-2026.json",
-    "articles/ai-dev-paradox-2026.json",
-    "articles/test-driven-development-2026.json",
-    "articles/ai-trends-nov-2026.json",
-    "articles/ai-driven-dev-devin-man-month.json"
+    "articles/ai-trend-2026-november.json",
+    "articles/scsk-ai-driven-dev-workflow.json",
+    "articles/swebok-v4-basics.json",
+    "articles/ai-trend-2026-11.json",
+    "articles/ai-driven-dev-understanding.json"
   ]
 }
