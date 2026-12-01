@@ -1,9 +1,9 @@
 {
   "articles": [
-    "articles/ai-trend-2026-november.json",
+    "articles/ai-trends-nov-2026.json",
     "articles/scsk-ai-driven-dev-workflow.json",
-    "articles/swebok-v4-basics.json",
-    "articles/ai-trend-2026-11.json",
-    "articles/ai-driven-dev-understanding.json"
+    "articles/software-dev-basics-2026.json",
+    "articles/santen-ai-agent-4000.json",
+    "articles/ctc-ai-driven-dev-cnative.json"
   ]
 }
