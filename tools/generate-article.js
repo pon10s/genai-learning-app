@@ -33,7 +33,7 @@ const MODEL =
     ? process.env.MODEL.trim()
     : PROVIDER === "anthropic"
     ? "claude-sonnet-4-6"
-    : "gemini-2.5-flash";
+    : "gemini-2.5-flash-lite";
 
 const CATEGORIES = ["trend", "ai-dev", "basics"];
 const CATEGORY_JP = { trend: "最新トレンド", "ai-dev": "AI駆動開発", basics: "開発の基礎" };
